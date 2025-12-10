@@ -1,10 +1,18 @@
-body {
-    margin: 0;
+/*entire page*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
+/*font*/
 body {
+    margin: 0;
     background-color: #d0e3ff;
-}
+    background-image: url(assets/images/website-clouds.png);
+    background-repeat: repeat-x repeat-y;
+  font-family: "Mitr", sans-serif;
+  }
 
 p {
     font-family: "Mitr", sans-serif;
@@ -37,27 +45,469 @@ font-family: "Mitr", sans-serif;
   font-style: normal;
 }
 
+/*check if these go to anything*/
 .container {
 width: 100vw;
 height: auto;
 display: flex;
 justify-content: center;
+margin: 0;
 }
 
 .container img {
     max-width: 100%;
     height: auto;
     object-fit: cover;
+    margin: 0;
+    position: relative;
 }
 
+/*"some of my works" centered*/
+div.some-of-my-works {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  width: auto;
+  text-align: center;
+  margin: auto;
+  padding: 30px;
+}
+
+/*scroll container*/
 div.scroll-container {
-  background-color: #333;
+  display: flex;
+  width: 350px;
+  background-color: #f0f0f0;
   overflow: auto;
   white-space: nowrap;
   padding: 10px;
-  margin: 100;
+  margin-left: auto;
+  margin-right: auto;
+  scroll-snap-type: x mandatory;
+  align-items: center;
+  border-radius: 25px;
 }
 
 div.scroll-container img {
-  padding: 10px;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: inline-block;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
+
+
+/*my photo*/
+.my-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  clip-path: circle(50%);
+}
+
+/*graphic design portfolio images*/
+h1.graphic-design-text {
+  display: flex;
+  margin-top: 70px;
+  align-items: center;
+  justify-content: center;
+}
+
+figure.graphic-design-gallery {
+  height: 1500px;
+}
+
+div.p-2-and-pics {
+  display: block;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+  margin-left: 450px;
+  margin-top: 50px;
+}
+
+div.p-2-front {
+position: absolute;
+left: 300px;
+top: 0;
+}
+
+div.p-2-side {
+ position:absolute;
+  left: 300px;
+  bottom: 0;
+}
+
+div.spoiled-coils {
+  display: block;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+  margin-left: 500px;
+}
+
+div.p-2-2 {
+  position: absolute;
+  left: 300px;
+}
+
+div.p-3 {
+  position: absolute;
+}
+
+div.p-2-gif {
+  position: absolute;
+  left: 110px;
+  margin-top: 410px;
+}
+
+/*charcoal portfolio images*/
+h1.charcoal-drawing-text {
+  display: flex;
+  margin-top: 70px;
+  align-items: center;
+  justify-content: center;
+}
+
+figure.charcoal-drawings {
+  display: block;
+  height: 1600px;
+  margin-top: 50px;
+}
+
+div.pins {
+  display: block;
+  position: relative;
+  margin-left: 400px;
+  top: 10px;
+}
+
+div.sink-and-silverware {
+display: block;
+position: relative;
+align-items: center;
+justify-content: center;
+}
+
+div.sink {
+  position: absolute;
+  left: 400px;
+  margin-top: 10px;
+}
+
+div.silverware {
+  position: absolute;
+  left: 817px;
+  margin-top: 10px;
+}
+
+div.soda-and-lipstick {
+  display: block;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+
+div.soda {
+  position: absolute;
+  left: 400px;
+  top: 430px;
+}
+
+div.lipstick {
+  position: absolute;
+  left: 817px;
+  top: 320px;
+}
+
+div.boots-and-portrait {
+  display: block;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+
+div.boots {
+ position: absolute;
+  left: 817px;
+  top: 623px;
+}
+
+div.portrait {
+  position: absolute;
+  top: 738px;
+  left: 400px;
+}
+
+/*"portfolio preview*/
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  margin-bottom: 30px;
+
+}
+
+div.portfolio-page {
+  display: block;
+  height: 550px;
+}
+
+/*portfolio links*/
+.portfolios {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.portfolios a {
+  background-color: rgb(106, 122, 225);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  padding: 15px 32px;
+  margin-left: 200px;
+  margin-right: 200px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+main.portfolios a:hover {
+  background-color: #d8abe6;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  padding: 20px 37px;
+  margin-left: 200px;
+  margin-right: 200px;
+  text-align: center;
+  text-decoration: underline;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/*portfolio scrollbars*/
+.portfolio-preview {
+display: flex;
+align-items: center;
+justify-content: center;
+margin-left: 50px;
+margin-right: 50px;
+margin-top: 10px;
+}
+
+div.graphic-design-scrollbar {
+  display: flex;
+  width: 850px;
+  height: 300px;
+  background-color: #f0f0f0;
+  overflow: auto;
+  white-space: nowrap;
+  padding: 10px;
+  margin-left: auto;
+  margin-right: 20px;
+  scroll-snap-type: x mandatory;
+  align-items: center;
+  border-radius: 25px;
+}
+
+div.graphic-design-scrollbar img {
+  padding-top: 25px;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: inline-block;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+div.charcoal-scrollbar {
+  display: flex;
+  width: 850px;
+  height: 300px;
+  background-color: #f0f0f0;
+  overflow: auto;
+  white-space: nowrap;
+  padding: 10px;
+  margin-left: 20px;
+  margin-right: auto;
+  scroll-snap-type: x mandatory;
+  align-items: center;
+  border-radius: 25px;
+}
+
+div.charcoal-scrollbar img {
+  padding-top: 25px;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: inline-block;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+ /*homepage bio background*/
+.homepage-header {
+    display: flex;
+    flex-direction: column;
+    background-color: #6878ba;
+    justify-content: center;
+    align-items: center;
+    background-image: url(assets/images/website-background-illustration-3.png);
+    background-size: 100%;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    padding: 10% 4% 10% 4%;
+    margin-top: 0px;
+}
+
+/*nav bar*/
+ .nav-container {
+    background: url(assets/images/website-header.png) no-repeat top center;
+    position: fixed;
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    top: 0;
+    background-size: contain;
+    background-repeat: repeat-x;
+}
+
+nav ul{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  list-style: none;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  right: 600px;
+}
+
+
+.logo {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 4%;
+  height: 7%;
+}
+
+/*footer*/
+footer {
+  display: flex;
+  height: 100px;
+  position: relative;
+  margin-top: 50px;
+  background-image: url(assets/images/website-footer.png);
+  background-size: 570px 130px;
+  background-repeat: repeat-x;
+  align-items: center;
+  justify-content: center;
+  bottom: 0;
+}
+
+div.footer {
+  display: block;
+  position: absolute;
+  top: 30px;
+}
+
+/*portfolio links position*/
+.portfolios {
+  display: block;
+  margin-top: 10px;
+}
+
+/*cv*/
+div.full-cv {
+  display: block;
+  height: 1000px;
+  background-image: url(assets/images/paper-for-website-cv.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 300;
+  background-size: contain;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+main.cv {
+  display: block;
+  position: absolute;
+  margin-top: 170px;
+  width: 1000px;
+}
+
+div.cv-paragraphs {
+  display: flex;
+}
+
+main.cv p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  width: 60%;
+  margin-left: 480px;
+  line-height: 25px;
+}
+
+/*contact*/
+figure.contact {
+  display: block;
+  position: relative;
+  top: 90px;
+  height: 700px;
+  margin-left: 20px;
+}
+
+div.contact-images {
+  display: block;
+  position: relative;
+  width: 5px;
+}
+
+div.gmail {
+  display: flex;
+  position: relative;
+  left: 80px;
+  bottom: 130px;
+}
+
+div.number {
+  display: flex;
+  position: relative;
+  left: 80px;
+  bottom: 80px;
+}
+
+div.linkedin {
+  display: flex;
+  position: relative;
+  left: 80px;
+  bottom: 235px;
+}
+
+

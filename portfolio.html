@@ -3,39 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>My Portfolio Site</title>
-  <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+  <title>Natalie Clifton Portfolio</title>
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-  body {
-  font-family: "Mitr", sans-serif;
-  }
-  </style>
-
-
  
 </head>
-<body>
-  <header>
-    <a href="index.html"><img src="/assets/images/My-website-logo.png" alt="My Logo" width="32" height="32"></a>
-    <div class="site-branding">
-      
-    </div>
-    <nav aria-label="Primary Navigation">
-      <ul>
+
+
+<body> 
+
+  <nav class="nav-container"> 
+    
+    <a href="index.html"><img src="assets/images/My-website-logo.png" alt="My Logo" width="32" height="32" class="logo"></a>
+
+      <ul class="mitr-light" class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="/assets/pdfs/Natalie-Clifton-Resume-(6).pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a href="assets/pdfs/Natalie-Clifton-Resume-(6).pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
         <li><a href="cv.html">CV</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
+      
     </nav>
 
-  </header>
+    <div class="portfolio-page">
+    <div class="preview">
+      <h2>Portfolio Preview</h2>
+    </div>
 
-    <a href="graphic-design-portfolio.html" class="mitr-semibold">Graphic Design Portfolio</a>
-    <a href="charcoal-portfolio.html" class="mitr-semibold">Charcoal Portfolio</a>
+    <figure class="portfolio-preview">
+    <div class="graphic-design-scrollbar">
+      <img src="assets/images/Natalie-Clifton-P-2.png" alt="" width="200" height="686" class="meowvvy-long-image">
+      <img src="assets/images/Natalie-Clifton-p-2-front-pic.png" alt="" width="200" height="157">
+      <img src="assets/images/Natalie-Clifton-p-2-side-pic.png" alt="" width="200" height="135">
+      <img src="assets/images/Natalie-Clifton-P-2-2.png" alt="" width="200" height="259">
+      <img src="assets/images/Natalie-Clifton-P-2-copy.gif" alt="" width="200" height="155">
+      <img src="assets/images/Natalie-Clifton-P-3.png" alt="" width="200" height="300">
+
+    </div>
+
+    <div class="charcoal-scrollbar">
+      <img class="pins-image" src="assets/images/pins-drawing.jpg" alt="Charcoal Drawing of Pins" width="600" height="220">
+      <img src="assets/images/sink-drawing.jpg" alt="Charcoal Drawing of Sink" width="400" height="415">
+      <img src="assets/images/silverware-drawing.jpg" alt="Charcoal Drawing of Silverware" width="400" height="302">
+     <img src="assets/images/soda-bottles-drawing.jpg" alt="Charcoal Drawing of Soda Bottles" width="400" height="300">
+      <img src="assets/images/lipstick-drawing.jpg" alt="Charcoal Drawing of Lipstick" width="400" height="295">
+     <img src="assets/images/boots-drawing.jpg" alt="Charcoal Drawing of Boots" width="400" height="300">
+     <img src="assets/images/Drawing-1-portrait.jpg" alt="Charcoal Portrait" width="400" height="442">
+
+    </div>
+
+    </figure>
+
+    <main class="portfolios">
+    <a href="graphic-design-portfolio.html" class="mitr-semibold">Click for Full Graphic Design Portfolio</a>
+    <a href="charcoal-portfolio.html" class="mitr-semibold">Click for Full Charcoal Portfolio</a>
+    </main>
+    </div>
 
   <footer>
     <p>&copy; 2025 Natalie Clifton — <a href="contact.html">Contact</a></p>
